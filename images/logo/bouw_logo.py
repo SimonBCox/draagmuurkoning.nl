@@ -16,17 +16,18 @@ from fontTools.ttLib import TTFont
 
 HIER = Path(__file__).parent
 FONTS = HIER / "fonts"
-BRON = Path(r"C:\Users\simon\OneDrive\Cox Constructieadvies\website\draagmuurkoning.nl\images\logo\logo_draagmuurkoning_officieel.jpg")
-DOEL = BRON.parent
+# Jordy's aangeleverde logo, met de slogan van voor 23-12-2026; alleen voor de merkkleuren.
+BRON = Path(r"C:\Users\simon\OneDrive\Cox Constructieadvies\website\draagmuurkoning.nl\images\logo\_vervallen\logo_draagmuurkoning_officieel_oude_slogan.jpg")
+DOEL = BRON.parent.parent
 
 WEGING = "SemiBold"
 WOORD_DONKER = "Draagmuur"
 WOORD_GOUD = "koning"
-ONDERREGEL = "SPECIALIST IN CONSTRUCTIE DOORBRAKEN"
+ONDERREGEL = "CONSTRUCTIEF VAKMANSCHAP"
 
 CAP = 100.0          # kapitaalhoogte in SVG-eenheden; alles schaalt hierop mee
 MARGE = 14.0
-REGEL_BREEDTE = 0.60  # onderregel t.o.v. de breedte van het woordmerk
+REGEL_BREEDTE = 0.50  # onderregel t.o.v. de breedte van het woordmerk
 REGEL_SPATIE = 0.24   # letterspatiëring onderregel, in em
 
 
